@@ -1,0 +1,5 @@
+  * [Home](https://github.com/waydenie/MakerSpaceClass/wiki/Home)
+  * [Introduction](https://github.com/waydenie/MakerSpaceClass/wiki/Intro)
+  * [Usage](https://github.com/waydenie/MakerSpaceClass/wiki/Usage)
+    * [Init mode](https://github.com/waydenie/MakerSpaceClass/wiki/Usage%3A-Init-mode)
+  * [Resources and Links](https://github.com/waydenie/MakerSpaceClass/wiki/Resources)
